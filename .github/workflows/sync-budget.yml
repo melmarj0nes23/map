@@ -1,0 +1,39 @@
+name: Sync BetterGov Budget & OSM Map Data
+
+on:
+  schedule:
+    # Runs every Monday at 02:00 UTC (10:00 AM PHT)
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run BetterGov budget & OSM map sync
+        run: |
+          node scripts/sync-bettergov-budget.mjs
+          npm run sync:map
+
+      - name: Commit updated snapshot if changed
+        run: |
+          if git diff --quiet public/data/national-budget-alcala.json public/data/alcala-map-data.json; then
+            echo "No changes to budget or map data"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/data/national-budget-alcala.json public/data/alcala-map-data.json
+          git commit -m "chore(data): auto-sync BetterGov GAA & OSM map snapshot"
+          git push

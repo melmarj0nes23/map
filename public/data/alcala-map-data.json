@@ -1,0 +1,2037 @@
+{
+  "syncedAt": "2026-11-24T20:40:49.812Z",
+  "attribution": "© OpenStreetMap contributors (ODbL) · PSA PSGC · BetterAlcala Budget",
+  "center": {
+    "lat": 15.8467,
+    "lng": 120.5219
+  },
+  "boundary": [
+    [
+      15.8594835,
+      120.4677053
+    ],
+    [
+      15.8273994,
+      120.4777345
+    ],
+    [
+      15.8277697,
+      120.4787457
+    ],
+    [
+      15.828002,
+      120.4794002
+    ],
+    [
+      15.8282084,
+      120.4801726
+    ],
+    [
+      15.8291013,
+      120.4823613
+    ],
+    [
+      15.830807,
+      120.4864275
+    ],
+    [
+      15.8311425,
+      120.4871035
+    ],
+    [
+      15.8313515,
+      120.4874468
+    ],
+    [
+      15.8314831,
+      120.4876345
+    ],
+    [
+      15.8318856,
+      120.4880798
+    ],
+    [
+      15.8321979,
+      120.4884016
+    ],
+    [
+      15.8325436,
+      120.4887423
+    ],
+    [
+      15.8329101,
+      120.4892331
+    ],
+    [
+      15.8332739,
+      120.4898339
+    ],
+    [
+      15.8336429,
+      120.4904428
+    ],
+    [
+      15.8338571,
+      120.4907995
+    ],
+    [
+      15.8342132,
+      120.4917437
+    ],
+    [
+      15.8346209,
+      120.4927281
+    ],
+    [
+      15.8350673,
+      120.4940155
+    ],
+    [
+      15.8354673,
+      120.4948953
+    ],
+    [
+      15.8357382,
+      120.4954344
+    ],
+    [
+      15.8358698,
+      120.4957107
+    ],
+    [
+      15.8359188,
+      120.4959467
+    ],
+    [
+      15.8358982,
+      120.4960754
+    ],
+    [
+      15.8358285,
+      120.4962015
+    ],
+    [
+      15.8356531,
+      120.4963356
+    ],
+    [
+      15.8355086,
+      120.4963785
+    ],
+    [
+      15.8353202,
+      120.4964134
+    ],
+    [
+      15.8350725,
+      120.4964831
+    ],
+    [
+      15.8348493,
+      120.4965918
+    ],
+    [
+      15.8346299,
+      120.4967299
+    ],
+    [
+      15.8343938,
+      120.4969458
+    ],
+    [
+      15.8342338,
+      120.4971376
+    ],
+    [
+      15.8340584,
+      120.4975131
+    ],
+    [
+      15.833968,
+      120.4978082
+    ],
+    [
+      15.8339603,
+      120.4979798
+    ],
+    [
+      15.8339939,
+      120.4981595
+    ],
+    [
+      15.8340635,
+      120.4983339
+    ],
+    [
+      15.8342338,
+      120.4986128
+    ],
+    [
+      15.8347477,
+      120.4992607
+    ],
+    [
+      15.8348673,
+      120.4994577
+    ],
+    [
+      15.834737,
+      120.4994376
+    ],
+    [
+      15.8346751,
+      120.4994269
+    ],
+    [
+      15.834586,
+      120.4994357
+    ],
+    [
+      15.8342132,
+      120.4996884
+    ],
+    [
+      15.8339964,
+      120.4998574
+    ],
+    [
+      15.8339422,
+      120.4999647
+    ],
+    [
+      15.8339319,
+      120.5000505
+    ],
+    [
+      15.8339371,
+      120.5001846
+    ],
+    [
+      15.8339822,
+      120.5003965
+    ],
+    [
+      15.8339822,
+      120.5005319
+    ],
+    [
+      15.8339551,
+      120.5006164
+    ],
+    [
+      15.8339151,
+      120.5006486
+    ],
+    [
+      15.8338777,
+      120.5006553
+    ],
+    [
+      15.8338158,
+      120.5006446
+    ],
+    [
+      15.8337281,
+      120.5005977
+    ],
+    [
+      15.8335603,
+      120.5004689
+    ],
+    [
+      15.833372,
+      120.5002812
+    ],
+    [
+      15.8332223,
+      120.5001926
+    ],
+    [
+      15.8331384,
+      120.5001833
+    ],
+    [
+      15.8330365,
+      120.5001953
+    ],
+    [
+      15.8327527,
+      120.5003428
+    ],
+    [
+      15.8325565,
+      120.5004984
+    ],
+    [
+      15.8322237,
+      120.5007425
+    ],
+    [
+      15.8315218,
+      120.501067
+    ],
+    [
+      15.831385,
+      120.5010751
+    ],
+    [
+      15.8312612,
+      120.5010349
+    ],
+    [
+      15.8310883,
+      120.50089
+    ],
+    [
+      15.8308689,
+      120.5006298
+    ],
+    [
+      15.8306444,
+      120.5004609
+    ],
+    [
+      15.8304612,
+      120.5003697
+    ],
+    [
+      15.8302264,
+      120.5003375
+    ],
+    [
+      15.8294368,
+      120.5003482
+    ],
+    [
+      15.828931,
+      120.5003187
+    ],
+    [
+      15.8279555,
+      120.5002302
+    ],
+    [
+      15.8263092,
+      120.5001202
+    ],
+    [
+      15.8258524,
+      120.5000478
+    ],
+    [
+      15.8252615,
+      120.5000049
+    ],
+    [
+      15.8246086,
+      120.5000183
+    ],
+    [
+      15.8223502,
+      120.5001251
+    ],
+    [
+      15.8191532,
+      120.4999593
+    ],
+    [
+      15.818081,
+      120.4999472
+    ],
+    [
+      15.8177855,
+      120.4999512
+    ],
+    [
+      15.81753,
+      120.4999875
+    ],
+    [
+      15.8172926,
+      120.5000076
+    ],
+    [
+      15.8168603,
+      120.4999593
+    ],
+    [
+      15.8162255,
+      120.4998641
+    ],
+    [
+      15.8156642,
+      120.4997675
+    ],
+    [
+      15.8154887,
+      120.499734
+    ],
+    [
+      15.8153971,
+      120.4996964
+    ],
+    [
+      15.8152926,
+      120.4996119
+    ],
+    [
+      15.815201,
+      120.499561
+    ],
+    [
+      15.8151145,
+      120.4995516
+    ],
+    [
+      15.8149519,
+      120.4995891
+    ],
+    [
+      15.8148551,
+      120.4995918
+    ],
+    [
+      15.8147313,
+      120.4995529
+    ],
+    [
+      15.8144345,
+      120.4994604
+    ],
+    [
+      15.8139093,
+      120.4993115
+    ],
+    [
+      15.8135105,
+      120.4991963
+    ],
+    [
+      15.7973742,
+      120.5616045
+    ],
+    [
+      15.8103299,
+      120.569576
+    ],
+    [
+      15.8124461,
+      120.569812
+    ],
+    [
+      15.8142069,
+      120.5733598
+    ],
+    [
+      15.8191541,
+      120.5748938
+    ],
+    [
+      15.8235795,
+      120.5724469
+    ],
+    [
+      15.8693447,
+      120.5567325
+    ],
+    [
+      15.8693453,
+      120.5566934
+    ],
+    [
+      15.8693711,
+      120.5565083
+    ],
+    [
+      15.8695104,
+      120.5561006
+    ],
+    [
+      15.8695827,
+      120.5559383
+    ],
+    [
+      15.8696098,
+      120.5557868
+    ],
+    [
+      15.8695543,
+      120.5553603
+    ],
+    [
+      15.8693789,
+      120.5548078
+    ],
+    [
+      15.8691157,
+      120.5541962
+    ],
+    [
+      15.8683985,
+      120.5529249
+    ],
+    [
+      15.8678773,
+      120.5519593
+    ],
+    [
+      15.8675471,
+      120.5511332
+    ],
+    [
+      15.8672994,
+      120.5500066
+    ],
+    [
+      15.8671755,
+      120.5483597
+    ],
+    [
+      15.8671755,
+      120.5481559
+    ],
+    [
+      15.8672478,
+      120.547834
+    ],
+    [
+      15.8676141,
+      120.546906
+    ],
+    [
+      15.8677225,
+      120.5465788
+    ],
+    [
+      15.8677638,
+      120.5462515
+    ],
+    [
+      15.8677535,
+      120.5458116
+    ],
+    [
+      15.8675316,
+      120.5436391
+    ],
+    [
+      15.8672426,
+      120.5420136
+    ],
+    [
+      15.8669691,
+      120.5404043
+    ],
+    [
+      15.8667163,
+      120.5394012
+    ],
+    [
+      15.866448,
+      120.538854
+    ],
+    [
+      15.8661693,
+      120.5384195
+    ],
+    [
+      15.865803,
+      120.5380601
+    ],
+    [
+      15.865127,
+      120.5375397
+    ],
+    [
+      15.8642756,
+      120.5370247
+    ],
+    [
+      15.8635841,
+      120.5366278
+    ],
+    [
+      15.8631146,
+      120.5363542
+    ],
+    [
+      15.8626553,
+      120.5359733
+    ],
+    [
+      15.8622683,
+      120.5355871
+    ],
+    [
+      15.8617316,
+      120.5349272
+    ],
+    [
+      15.8610608,
+      120.5338865
+    ],
+    [
+      15.8605964,
+      120.5326474
+    ],
+    [
+      15.8601991,
+      120.531553
+    ],
+    [
+      15.8601268,
+      120.5309522
+    ],
+    [
+      15.8602042,
+      120.530448
+    ],
+    [
+      15.8604003,
+      120.5299008
+    ],
+    [
+      15.8605551,
+      120.5293429
+    ],
+    [
+      15.8605348,
+      120.5292306
+    ],
+    [
+      15.8669126,
+      120.5290998
+    ],
+    [
+      15.8725621,
+      120.5310743
+    ],
+    [
+      15.8772192,
+      120.5311696
+    ],
+    [
+      15.8648375,
+      120.4868644
+    ],
+    [
+      15.8594835,
+      120.4677053
+    ]
+  ],
+  "barangays": [
+    {
+      "name": "Anulid",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "source": "Municipal Center Fallback",
+      "osmUrl": "https://www.openstreetmap.org/#map=14/15.8467/120.5219"
+    },
+    {
+      "name": "Atainan",
+      "lat": 15.849767,
+      "lng": 120.4759121,
+      "source": "OpenStreetMap",
+      "osmUrl": "https://www.openstreetmap.org/node/3537841078"
+    },
+    {
+      "name": "Bersamin",
+      "lat": 15.8158926,
+      "lng": 120.5543891,
+      "source": "OpenStreetMap",
+      "osmUrl": "https://www.openstreetmap.org/node/3537884122"
+    },
+    {
+      "name": "Canarvacanan",
+      "lat": 15.8437299,
+      "lng": 120.5244978,
+      "source": "OpenStreetMap",
+      "osmUrl": "https://www.openstreetmap.org/node/3538153337"
+    },
+    {
+      "name": "Caranglaan",
+      "lat": 15.8423741,
+      "lng": 120.4766576,
+      "source": "OpenStreetMap",
+      "osmUrl": "https://www.openstreetmap.org/node/3537841085"
+    },
+    {
+      "name": "Curareng",
+      "lat": 15.8561792,
+      "lng": 120.4834449,
+      "source": "OpenStreetMap",
+      "osmUrl": "https://www.openstreetmap.org/node/12078013142"
+    },
+    {
+      "name": "Gualsic",
+      "lat": 15.8592212,
+      "lng": 120.499099,
+      "source": "OpenStreetMap",
+      "osmUrl": "https://www.openstreetmap.org/node/10885710569"
+    },
+    {
+      "name": "Kisikis",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "source": "Municipal Center Fallback",
+      "osmUrl": "https://www.openstreetmap.org/#map=14/15.8467/120.5219"
+    },
+    {
+      "name": "Laoac",
+      "lat": 15.8334807,
+      "lng": 120.5064611,
+      "source": "OpenStreetMap",
+      "osmUrl": "https://www.openstreetmap.org/node/3537884123"
+    },
+    {
+      "name": "Macayo",
+      "lat": 15.8646677,
+      "lng": 120.5126113,
+      "source": "OpenStreetMap",
+      "osmUrl": "https://www.openstreetmap.org/node/10885710568"
+    },
+    {
+      "name": "Pindangan Centro",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "source": "Municipal Center Fallback",
+      "osmUrl": "https://www.openstreetmap.org/#map=14/15.8467/120.5219"
+    },
+    {
+      "name": "Pindangan East",
+      "lat": 15.8603797,
+      "lng": 120.5536866,
+      "source": "OpenStreetMap",
+      "osmUrl": "https://www.openstreetmap.org/node/9589814217"
+    },
+    {
+      "name": "Pindangan West",
+      "lat": 15.8585788,
+      "lng": 120.5458116,
+      "source": "OpenStreetMap",
+      "osmUrl": "https://www.openstreetmap.org/node/9589814218"
+    },
+    {
+      "name": "Poblacion East",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "source": "Municipal Center Fallback",
+      "osmUrl": "https://www.openstreetmap.org/#map=14/15.8467/120.5219"
+    },
+    {
+      "name": "Poblacion West",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "source": "Municipal Center Fallback",
+      "osmUrl": "https://www.openstreetmap.org/#map=14/15.8467/120.5219"
+    },
+    {
+      "name": "San Juan",
+      "lat": 15.8425182,
+      "lng": 120.5164848,
+      "source": "OpenStreetMap",
+      "osmUrl": "https://www.openstreetmap.org/node/12368056342"
+    },
+    {
+      "name": "San Nicolas",
+      "lat": 15.8476129,
+      "lng": 120.526033,
+      "source": "OpenStreetMap",
+      "osmUrl": "https://www.openstreetmap.org/node/12436962732"
+    },
+    {
+      "name": "San Pedro Apartado",
+      "lat": 15.8342422,
+      "lng": 120.5675091,
+      "source": "OpenStreetMap",
+      "osmUrl": "https://www.openstreetmap.org/node/3538153343"
+    },
+    {
+      "name": "San Pedro Ili",
+      "lat": 15.8483715,
+      "lng": 120.5318695,
+      "source": "OpenStreetMap",
+      "osmUrl": "https://www.openstreetmap.org/node/9589814405"
+    },
+    {
+      "name": "San Vicente",
+      "lat": 15.8436715,
+      "lng": 120.5095884,
+      "source": "OpenStreetMap",
+      "osmUrl": "https://www.openstreetmap.org/node/11234221339"
+    },
+    {
+      "name": "Vacante",
+      "lat": 15.8193055,
+      "lng": 120.5720651,
+      "source": "OpenStreetMap",
+      "osmUrl": "https://www.openstreetmap.org/node/11234199539"
+    }
+  ],
+  "facilities": [
+    {
+      "id": "node-2389467856",
+      "name": "Holy Rood Academy",
+      "category": "school",
+      "lat": 15.8449564,
+      "lng": 120.5221906,
+      "barangay": null,
+      "address": null,
+      "osmUrl": "https://www.openstreetmap.org/node/2389467856",
+      "osmType": "school"
+    },
+    {
+      "id": "way-795553730",
+      "name": "San Juan Elementary School",
+      "category": "school",
+      "lat": 15.842199549999998,
+      "lng": 120.5165377,
+      "barangay": "San Juan",
+      "address": "Funston Street",
+      "osmUrl": "https://www.openstreetmap.org/way/795553730",
+      "osmType": "school"
+    },
+    {
+      "id": "way-808877196",
+      "name": "San Vicente Elementary School",
+      "category": "school",
+      "lat": 15.84417987142857,
+      "lng": 120.50915005714286,
+      "barangay": "San Vicente",
+      "address": null,
+      "osmUrl": "https://www.openstreetmap.org/way/808877196",
+      "osmType": "school"
+    },
+    {
+      "id": "way-835202499",
+      "name": "Laoac Elementary School",
+      "category": "school",
+      "lat": 15.830644419999999,
+      "lng": 120.50674984,
+      "barangay": "Laoac",
+      "address": "Sinabaan Road",
+      "osmUrl": "https://www.openstreetmap.org/way/835202499",
+      "osmType": "school"
+    },
+    {
+      "id": "way-835203321",
+      "name": "Cipriano P. Primicias National High School",
+      "category": "school",
+      "lat": 15.840212515384618,
+      "lng": 120.5095081,
+      "barangay": null,
+      "address": "National Road",
+      "osmUrl": "https://www.openstreetmap.org/way/835203321",
+      "osmType": "school"
+    },
+    {
+      "id": "way-835667931",
+      "name": "Atainan-Caranglaan Integrated School",
+      "category": "school",
+      "lat": 15.84237776,
+      "lng": 120.47566384,
+      "barangay": "Caranglaan",
+      "address": null,
+      "osmUrl": "https://www.openstreetmap.org/way/835667931",
+      "osmType": "school"
+    },
+    {
+      "id": "way-628235677",
+      "name": "Artacho Elementary School",
+      "category": "school",
+      "lat": 15.81153928,
+      "lng": 120.56495872,
+      "barangay": null,
+      "address": null,
+      "osmUrl": "https://www.openstreetmap.org/way/628235677",
+      "osmType": "school"
+    },
+    {
+      "id": "way-788081307",
+      "name": "Artacho Barangay Hall",
+      "category": "barangay_hall",
+      "lat": 15.811042839999999,
+      "lng": 120.56529106,
+      "barangay": null,
+      "address": null,
+      "osmUrl": "https://www.openstreetmap.org/way/788081307",
+      "osmType": "townhall"
+    },
+    {
+      "id": "way-835204188",
+      "name": "Bersamin Elementary School",
+      "category": "school",
+      "lat": 15.816341099999999,
+      "lng": 120.55457701999998,
+      "barangay": "Bersamin",
+      "address": null,
+      "osmUrl": "https://www.openstreetmap.org/way/835204188",
+      "osmType": "school"
+    },
+    {
+      "id": "way-835204202",
+      "name": "Bersamin Agro-Industrial High School",
+      "category": "school",
+      "lat": 15.815623066666667,
+      "lng": 120.55477824999998,
+      "barangay": "Bersamin",
+      "address": null,
+      "osmUrl": "https://www.openstreetmap.org/way/835204202",
+      "osmType": "school"
+    },
+    {
+      "id": "way-835206173",
+      "name": "Vacante Elementary School",
+      "category": "school",
+      "lat": 15.81892114,
+      "lng": 120.57190202,
+      "barangay": "Vacante",
+      "address": "Catalon Street",
+      "osmUrl": "https://www.openstreetmap.org/way/835206173",
+      "osmType": "school"
+    },
+    {
+      "id": "way-835206306",
+      "name": "San Pedro Apartado Elementary School",
+      "category": "school",
+      "lat": 15.835249199999998,
+      "lng": 120.56472819999999,
+      "barangay": "San Pedro Apartado",
+      "address": null,
+      "osmUrl": "https://www.openstreetmap.org/way/835206306",
+      "osmType": "school"
+    },
+    {
+      "id": "way-1105735791",
+      "name": "San Felipe-Mangandingay Road",
+      "category": "bridge",
+      "lat": 15.834303299999998,
+      "lng": 120.54599365,
+      "barangay": null,
+      "address": null,
+      "osmUrl": "https://www.openstreetmap.org/way/1105735791",
+      "osmType": "bridge"
+    },
+    {
+      "id": "node-12368056310",
+      "name": "Saint Joseph Drug",
+      "category": "health",
+      "lat": 15.8465626,
+      "lng": 120.5214526,
+      "barangay": null,
+      "address": null,
+      "osmUrl": "https://www.openstreetmap.org/node/12368056310",
+      "osmType": "pharmacy"
+    },
+    {
+      "id": "node-12368056313",
+      "name": "Alcala Rural Health Unit",
+      "category": "health",
+      "lat": 15.8456126,
+      "lng": 120.5216635,
+      "barangay": null,
+      "address": null,
+      "osmUrl": "https://www.openstreetmap.org/node/12368056313",
+      "osmType": "doctors"
+    },
+    {
+      "id": "node-12436962763",
+      "name": "BBB General Marketing and Drugmart",
+      "category": "health",
+      "lat": 15.8465131,
+      "lng": 120.5226689,
+      "barangay": null,
+      "address": null,
+      "osmUrl": "https://www.openstreetmap.org/node/12436962763",
+      "osmType": "pharmacy"
+    },
+    {
+      "id": "way-312528718",
+      "name": "Alcala Police Station",
+      "category": "safety",
+      "lat": 15.84625884,
+      "lng": 120.52160018,
+      "barangay": null,
+      "address": null,
+      "osmUrl": "https://www.openstreetmap.org/way/312528718",
+      "osmType": "police"
+    },
+    {
+      "id": "way-788214340",
+      "name": "Alcala Central School",
+      "category": "school",
+      "lat": 15.84692502,
+      "lng": 120.52028077999998,
+      "barangay": null,
+      "address": "Rizal Street",
+      "osmUrl": "https://www.openstreetmap.org/way/788214340",
+      "osmType": "school"
+    },
+    {
+      "id": "way-835669348",
+      "name": "Olea National High School",
+      "category": "school",
+      "lat": 15.85931564,
+      "lng": 120.48551156,
+      "barangay": null,
+      "address": null,
+      "osmUrl": "https://www.openstreetmap.org/way/835669348",
+      "osmType": "school"
+    },
+    {
+      "id": "way-835669358",
+      "name": "Olea Elementary School",
+      "category": "school",
+      "lat": 15.860234188888889,
+      "lng": 120.48557445555555,
+      "barangay": null,
+      "address": null,
+      "osmUrl": "https://www.openstreetmap.org/way/835669358",
+      "osmType": "school"
+    },
+    {
+      "id": "way-1337189291",
+      "name": "Alcala Municipal Hall",
+      "category": "barangay_hall",
+      "lat": 15.846019860000002,
+      "lng": 120.52185798000001,
+      "barangay": null,
+      "address": null,
+      "osmUrl": "https://www.openstreetmap.org/way/1337189291",
+      "osmType": "townhall"
+    },
+    {
+      "id": "way-1344336710",
+      "name": "Alcala Fire Station",
+      "category": "safety",
+      "lat": 15.847131339999999,
+      "lng": 120.52116108,
+      "barangay": null,
+      "address": null,
+      "osmUrl": "https://www.openstreetmap.org/way/1344336710",
+      "osmType": "fire_station"
+    },
+    {
+      "id": "way-1344336712",
+      "name": "Alcala Public Market",
+      "category": "civic",
+      "lat": 15.84604483333333,
+      "lng": 120.52196188888888,
+      "barangay": null,
+      "address": null,
+      "osmUrl": "https://www.openstreetmap.org/way/1344336712",
+      "osmType": "marketplace"
+    },
+    {
+      "id": "way-773690882",
+      "name": "Pindangan West Elementary School",
+      "category": "school",
+      "lat": 15.8584832875,
+      "lng": 120.54640467499999,
+      "barangay": "Pindangan West",
+      "address": "Provincial Highway",
+      "osmUrl": "https://www.openstreetmap.org/way/773690882",
+      "osmType": "school"
+    },
+    {
+      "id": "way-835211450",
+      "name": "Pindangan National High School – Alcala",
+      "category": "school",
+      "lat": 15.85704718,
+      "lng": 120.54731048000001,
+      "barangay": null,
+      "address": "Mencias Street",
+      "osmUrl": "https://www.openstreetmap.org/way/835211450",
+      "osmType": "school"
+    },
+    {
+      "id": "way-835213139",
+      "name": "Pindangan East Elementary School",
+      "category": "school",
+      "lat": 15.859549140000002,
+      "lng": 120.55375906000002,
+      "barangay": "Pindangan East",
+      "address": "National Road",
+      "osmUrl": "https://www.openstreetmap.org/way/835213139",
+      "osmType": "school"
+    }
+  ],
+  "projects": [
+    {
+      "id": "dpwh-26AI0042",
+      "sourceType": "DPWH",
+      "code": "26AI0042",
+      "name": "Construction of Multi-Purpose Building (Covered Court), San Juan Elementary School",
+      "agency": "DPWH Pangasinan 3rd District Engineering Office",
+      "amountPhp": null,
+      "fiscalLabel": "FY 2026 Cycle",
+      "statusLabel": "Verified in DPWH Registry",
+      "documentUrl": "https://www.dpwh.gov.ph/",
+      "lat": 15.842199549999998,
+      "lng": 120.5165377,
+      "barangay": "San Juan",
+      "matchPrecision": "Exact Landmark",
+      "matchedFacility": "San Juan Elementary School"
+    },
+    {
+      "id": "dpwh-25AI0044",
+      "sourceType": "DPWH",
+      "code": "25AI0044",
+      "name": "Construction of Multi-Purpose Building, Barangay Atainan",
+      "agency": "DPWH Pangasinan 3rd District Engineering Office",
+      "amountPhp": 5878898,
+      "fiscalLabel": "FY 2025 Cycle",
+      "statusLabel": "Awarded (₱5,878,898.00)",
+      "documentUrl": "https://www.dpwh.gov.ph/",
+      "lat": 15.849767,
+      "lng": 120.4759121,
+      "barangay": "Atainan",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "dpwh-25AI0045",
+      "sourceType": "DPWH",
+      "code": "25AI0045",
+      "name": "Construction of Multi-Purpose Building, Barangay San Juan",
+      "agency": "DPWH Pangasinan 3rd District Engineering Office",
+      "amountPhp": 5878271.9,
+      "fiscalLabel": "FY 2025 Cycle",
+      "statusLabel": "Awarded (₱5,878,271.90)",
+      "documentUrl": "https://www.dpwh.gov.ph/",
+      "lat": 15.8425182,
+      "lng": 120.5164848,
+      "barangay": "San Juan",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "dpwh-24AI0191",
+      "sourceType": "DPWH",
+      "code": "24AI0191",
+      "name": "Repair/Rehabilitation of Alcala Earthdike at Alcala Section",
+      "agency": "DPWH Pangasinan 3rd District Engineering Office",
+      "amountPhp": null,
+      "fiscalLabel": "FY 2024 Cycle",
+      "statusLabel": "Verified in DPWH Registry",
+      "documentUrl": "https://www.dpwh.gov.ph/",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Town-Wide / Unspecified",
+      "matchPrecision": "Municipal-Wide",
+      "matchedFacility": null
+    },
+    {
+      "id": "dpwh-24AI0084",
+      "sourceType": "DPWH",
+      "code": "24AI0084",
+      "name": "Construction of Multi-Purpose Building (Covered Court) at South Central School",
+      "agency": "DPWH Pangasinan 3rd District Engineering Office",
+      "amountPhp": null,
+      "fiscalLabel": "FY 2024 Cycle",
+      "statusLabel": "Verified in DPWH Registry",
+      "documentUrl": "https://www.dpwh.gov.ph/",
+      "lat": 15.8437299,
+      "lng": 120.5244978,
+      "barangay": "Canarvacanan",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "dpwh-22AI0015",
+      "sourceType": "DPWH",
+      "code": "22AI0015",
+      "name": "Construction of Multi-Purpose Building (Convertible to Evacuation Center)",
+      "agency": "DPWH Pangasinan 3rd District Engineering Office",
+      "amountPhp": null,
+      "fiscalLabel": "FY 2022 Cycle",
+      "statusLabel": "Verified in DPWH Registry",
+      "documentUrl": "https://www.dpwh.gov.ph/",
+      "lat": 15.8342422,
+      "lng": 120.5675091,
+      "barangay": "San Pedro Apartado",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "dpwh-21AI0076",
+      "sourceType": "DPWH",
+      "code": "21AI0076",
+      "name": "Construction of Road in Barangays Poblacion West – San Juan – San Vicente – Laoac",
+      "agency": "DPWH Pangasinan 3rd District Engineering Office",
+      "amountPhp": 17820000,
+      "fiscalLabel": "FY 2021 Cycle",
+      "statusLabel": "Verified (ABC ₱17,820,000.00)",
+      "documentUrl": "https://www.dpwh.gov.ph/",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Town-Wide / Unspecified",
+      "matchPrecision": "Municipal-Wide",
+      "matchedFacility": null
+    },
+    {
+      "id": "dpwh-21AI0060",
+      "sourceType": "DPWH",
+      "code": "21AI0060",
+      "name": "Construction of Multi-Purpose Building, Barangay Pindangan Centro",
+      "agency": "DPWH Pangasinan 3rd District Engineering Office",
+      "amountPhp": null,
+      "fiscalLabel": "FY 2021 Cycle",
+      "statusLabel": "Verified in DPWH Registry",
+      "documentUrl": "https://www.dpwh.gov.ph/",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Pindangan Centro",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "dpwh-21AI0032",
+      "sourceType": "DPWH",
+      "code": "21AI0032",
+      "name": "Construction of 135M Drainage with Cover, Brgy. Poblacion East",
+      "agency": "DPWH Pangasinan 3rd District Engineering Office",
+      "amountPhp": null,
+      "fiscalLabel": "FY 2021 Cycle",
+      "statusLabel": "Implemented",
+      "documentUrl": "https://www.dpwh.gov.ph/",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Poblacion East",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "dpwh-19AI0316",
+      "sourceType": "DPWH",
+      "code": "19AI0316",
+      "name": "Construction of Multi-Purpose Building, Brgy. San Pedro Ili",
+      "agency": "DPWH Pangasinan 3rd District Engineering Office",
+      "amountPhp": null,
+      "fiscalLabel": "FY 2019 Cycle",
+      "statusLabel": "Verified in DPWH Registry",
+      "documentUrl": "https://www.dpwh.gov.ph/",
+      "lat": 15.8483715,
+      "lng": 120.5318695,
+      "barangay": "San Pedro Ili",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "dpwh-17AI0270",
+      "sourceType": "DPWH",
+      "code": "17AI0270",
+      "name": "Construction of Day Care Center Building at Barangay Poblacion West",
+      "agency": "DPWH Pangasinan 3rd District Engineering Office",
+      "amountPhp": null,
+      "fiscalLabel": "FY 2017 Cycle",
+      "statusLabel": "Verified in DPWH Registry",
+      "documentUrl": "https://www.dpwh.gov.ph/",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Poblacion West",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "dpwh-17AI0120",
+      "sourceType": "DPWH",
+      "code": "17AI0120",
+      "name": "Repair/Rehabilitation of River Bank Control Works, Sta. 0+000 to Sta. 0+424, Brgy. Macayo",
+      "agency": "DPWH Pangasinan 3rd District Engineering Office",
+      "amountPhp": null,
+      "fiscalLabel": "FY 2017 Cycle",
+      "statusLabel": "Verified in DPWH Registry",
+      "documentUrl": "https://www.dpwh.gov.ph/",
+      "lat": 15.8646677,
+      "lng": 120.5126113,
+      "barangay": "Macayo",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of flood control riverbank structure along agno and allied rivers alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2024",
+      "name": "Construction of Flood Control Riverbank Structure along Agno and Allied Rivers, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 100000000,
+      "fiscalLabel": "FY 2024",
+      "statusLabel": "₱100.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Town-Wide / Unspecified",
+      "matchPrecision": "Municipal-Wide",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|improvement of road alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2024",
+      "name": "Improvement of Road, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 20000000,
+      "fiscalLabel": "FY 2024",
+      "statusLabel": "₱20.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Town-Wide / Unspecified",
+      "matchPrecision": "Municipal-Wide",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-05-001|concreting of purok 5  6 brgy san pedro apartado fmr brgy san pedro apartado alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2024",
+      "name": "Concreting of Purok 5 & 6 Brgy. San Pedro Apartado FMR, Brgy. San Pedro Apartado, Alcala, Pangasinan",
+      "agency": "Department of Agriculture (DA)",
+      "amountPhp": 15000000,
+      "fiscalLabel": "FY 2024",
+      "statusLabel": "₱15.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8342422,
+      "lng": 120.5675091,
+      "barangay": "San Pedro Apartado",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-05-001|concreting of sitio gualao  sitio belidan brgy bersamin fmr brgy bersamin alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2024",
+      "name": "Concreting of Sitio Gualao - Sitio Belidan, Brgy. Bersamin FMR, Brgy. Bersamin, Alcala, Pangasinan",
+      "agency": "Department of Agriculture (DA)",
+      "amountPhp": 15000000,
+      "fiscalLabel": "FY 2024",
+      "statusLabel": "₱15.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8158926,
+      "lng": 120.5543891,
+      "barangay": "Bersamin",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-05-001|concreting of sitio malaguena brgy macayo fmr brgy macayo alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2024",
+      "name": "Concreting of Sitio Malaguena, Brgy. Macayo FMR, Brgy. Macayo, Alcala, Pangasinan",
+      "agency": "Department of Agriculture (DA)",
+      "amountPhp": 12500000,
+      "fiscalLabel": "FY 2024",
+      "statusLabel": "₱12.50M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8646677,
+      "lng": 120.5126113,
+      "barangay": "Macayo",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of road brgy san pedro ili alcalapangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2024",
+      "name": "Construction of Road, Brgy. San Pedro Ili, Alcala,Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 10000000,
+      "fiscalLabel": "FY 2024",
+      "statusLabel": "₱10.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8483715,
+      "lng": 120.5318695,
+      "barangay": "San Pedro Ili",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multi  purpose building  covered court  at pindangan east elementary school barangay pindangan east alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2024",
+      "name": "Construction of Multi - Purpose Building  ( Covered Court )  at Pindangan East Elementary School, Barangay Pindangan East, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 7500000,
+      "fiscalLabel": "FY 2024",
+      "statusLabel": "₱7.50M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.859549140000002,
+      "lng": 120.55375906000002,
+      "barangay": "Pindangan East",
+      "matchPrecision": "Exact Landmark",
+      "matchedFacility": "Pindangan East Elementary School"
+    },
+    {
+      "id": "gaa-18-001|construction of multi  purpose building  covered court  at south central school barangay canarvacanan alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2024",
+      "name": "Construction of Multi - Purpose Building  ( Covered Court )  at South Central School, Barangay Canarvacanan, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 7500000,
+      "fiscalLabel": "FY 2024",
+      "statusLabel": "₱7.50M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8437299,
+      "lng": 120.5244978,
+      "barangay": "Canarvacanan",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multi  purpose building  covered court  at vacante integrated school barangay vacante alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2024",
+      "name": "Construction of Multi - Purpose Building  ( Covered Court )  at Vacante Integrated School, Barangay Vacante, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 7500000,
+      "fiscalLabel": "FY 2024",
+      "statusLabel": "₱7.50M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8193055,
+      "lng": 120.5720651,
+      "barangay": "Vacante",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multi  purpose building  covered court  san pedro 2i elementary school barangay san pedo ili alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2024",
+      "name": "Construction of Multi - Purpose Building  ( Covered Court )  San PedRO 2I Elementary School, Barangay San Pedo Ili, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 7500000,
+      "fiscalLabel": "FY 2024",
+      "statusLabel": "₱7.50M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Town-Wide / Unspecified",
+      "matchPrecision": "Municipal-Wide",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multi  purpose building at barangay pindangan east alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2024",
+      "name": "Construction of Multi - Purpose Building at Barangay Pindangan East, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 6000000,
+      "fiscalLabel": "FY 2024",
+      "statusLabel": "₱6.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8603797,
+      "lng": 120.5536866,
+      "barangay": "Pindangan East",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multi  purpose building  barangay san nicolas alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2024",
+      "name": "Construction of Multi - Purpose Building , Barangay San Nicolas, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 5000000,
+      "fiscalLabel": "FY 2024",
+      "statusLabel": "₱5.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8476129,
+      "lng": 120.526033,
+      "barangay": "San Nicolas",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building  senior citizens center   barangay poblacion west alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2024",
+      "name": "Construction of Multipurpose Building   ( Senior Citizens Center ) , Barangay Poblacion West, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 5000000,
+      "fiscalLabel": "FY 2024",
+      "statusLabel": "₱5.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Poblacion West",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-05-001|concreting of brgy macayo fmr brgy macayo alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2025",
+      "name": "Concreting of Brgy. Macayo FMR, Brgy. Macayo, Alcala, Pangasinan",
+      "agency": "Department of Agriculture (DA)",
+      "amountPhp": 10000000,
+      "fiscalLabel": "FY 2025",
+      "statusLabel": "₱10.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8646677,
+      "lng": 120.5126113,
+      "barangay": "Macayo",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-05-001|concreting of brgy san pedro apartado fmr brgy san pedro apartado alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2020, 2025",
+      "name": "Concreting of Brgy. San Pedro Apartado FMR, Brgy. San Pedro Apartado, Alcala, Pangasinan",
+      "agency": "Department of Agriculture (DA)",
+      "amountPhp": 22500000,
+      "fiscalLabel": "FY 2020, 2025",
+      "statusLabel": "₱22.50M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8342422,
+      "lng": 120.5675091,
+      "barangay": "San Pedro Apartado",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-05-001|concreting of zone iii brgy pindangan east fmr brgy pinadangan east alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2023",
+      "name": "Concreting of Zone III, Brgy. Pindangan East FMR, Brgy. Pinadangan East, Alcala, Pangasinan",
+      "agency": "Department of Agriculture (DA)",
+      "amountPhp": 12500000,
+      "fiscalLabel": "FY 2023",
+      "statusLabel": "₱12.50M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8603797,
+      "lng": 120.5536866,
+      "barangay": "Pindangan East",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of 135m drainage with cover barangay poblacion east alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2021",
+      "name": "Construction of 135m Drainage with Cover, Barangay Poblacion East, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 2000000,
+      "fiscalLabel": "FY 2021",
+      "statusLabel": "₱2.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Poblacion East",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of flood control structure along agno river brgy laoac left bank alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2020",
+      "name": "Construction of Flood Control Structure along Agno River, Brgy. Laoac (Left Bank),  Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 40000000,
+      "fiscalLabel": "FY 2020",
+      "statusLabel": "₱40.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8334807,
+      "lng": 120.5064611,
+      "barangay": "Laoac",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of flood control structure along agno river package 1 alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2020",
+      "name": "Construction of Flood Control Structure along Agno River (Package 1), Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 50000000,
+      "fiscalLabel": "FY 2020",
+      "statusLabel": "₱50.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Town-Wide / Unspecified",
+      "matchPrecision": "Municipal-Wide",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of flood control structure along agno river package 2 alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2022",
+      "name": "Construction of Flood Control Structure along Agno River (Package 2), Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 35000000,
+      "fiscalLabel": "FY 2022",
+      "statusLabel": "₱35.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Town-Wide / Unspecified",
+      "matchPrecision": "Municipal-Wide",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of flood control structure along agno river sta 0000  sta 0600 brgy macayo alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2022",
+      "name": "Construction of Flood Control Structure along Agno River, Sta. 0+000 - Sta. 0+600, Brgy. Macayo, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 10000000,
+      "fiscalLabel": "FY 2022",
+      "statusLabel": "₱10.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8646677,
+      "lng": 120.5126113,
+      "barangay": "Macayo",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building at barangay anulid alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2025",
+      "name": "Construction of Multi-Purpose Building at Barangay Anulid, Alcala Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 7500000,
+      "fiscalLabel": "FY 2025",
+      "statusLabel": "₱7.50M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Anulid",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building barangay anulid alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2021",
+      "name": "Construction of Multi-Purpose Building, Barangay Anulid, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 5500000,
+      "fiscalLabel": "FY 2021",
+      "statusLabel": "₱5.50M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Anulid",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building barangay atainan alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2025",
+      "name": "Construction of Multi-Purpose Building, Barangay Atainan, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 6000000,
+      "fiscalLabel": "FY 2025",
+      "statusLabel": "₱6.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.849767,
+      "lng": 120.4759121,
+      "barangay": "Atainan",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building barangay canarvacanan alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2021",
+      "name": "Construction of Multi-Purpose Building, Barangay Canarvacanan, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 2000000,
+      "fiscalLabel": "FY 2021",
+      "statusLabel": "₱2.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8437299,
+      "lng": 120.5244978,
+      "barangay": "Canarvacanan",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building barangay kisikis alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2021",
+      "name": "Construction of Multi-Purpose Building, Barangay Kisikis, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 5500000,
+      "fiscalLabel": "FY 2021",
+      "statusLabel": "₱5.50M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Kisikis",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building barangay pindangan centro alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2021",
+      "name": "Construction of Multi-Purpose Building, Barangay Pindangan Centro, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 5500000,
+      "fiscalLabel": "FY 2021",
+      "statusLabel": "₱5.50M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Pindangan Centro",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building barangay san juan alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2025",
+      "name": "Construction of Multi-Purpose Building, Barangay San Juan, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 6000000,
+      "fiscalLabel": "FY 2025",
+      "statusLabel": "₱6.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8425182,
+      "lng": 120.5164848,
+      "barangay": "San Juan",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building brgy atainan alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2020",
+      "name": "Construction of Multi-purpose Building, Brgy. Atainan, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 2000000,
+      "fiscalLabel": "FY 2020",
+      "statusLabel": "₱2.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.849767,
+      "lng": 120.4759121,
+      "barangay": "Atainan",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building brgy canarvacanan alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2021",
+      "name": "Construction of Multi-Purpose Building, Brgy. Canarvacanan, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 3000000,
+      "fiscalLabel": "FY 2021",
+      "statusLabel": "₱3.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8437299,
+      "lng": 120.5244978,
+      "barangay": "Canarvacanan",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building brgy san pedro ili alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2020",
+      "name": "Construction of Multi-purpose Building, Brgy. San Pedro Ili, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 6000000,
+      "fiscalLabel": "FY 2020",
+      "statusLabel": "₱6.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8483715,
+      "lng": 120.5318695,
+      "barangay": "San Pedro Ili",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building brgy vacante alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2020",
+      "name": "Construction of Multi-purpose Building, Brgy. Vacante, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 4725000,
+      "fiscalLabel": "FY 2020",
+      "statusLabel": "₱4.72M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8193055,
+      "lng": 120.5720651,
+      "barangay": "Vacante",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building convertible to evacuation center barangay caranglaan alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2022",
+      "name": "Construction of Multi-Purpose Building, Convertible to Evacuation Center, Barangay Caranglaan, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 6000000,
+      "fiscalLabel": "FY 2022",
+      "statusLabel": "₱6.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8423741,
+      "lng": 120.4766576,
+      "barangay": "Caranglaan",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building convertible to evacuation center barangay gualsic alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2022",
+      "name": "Construction of Multi-Purpose Building, Convertible to Evacuation Center, Barangay Gualsic, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 7000000,
+      "fiscalLabel": "FY 2022",
+      "statusLabel": "₱7.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8592212,
+      "lng": 120.499099,
+      "barangay": "Gualsic",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building convertible to evacuation center barangay san pedro apartado alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2022",
+      "name": "Construction of Multi-Purpose Building, Convertible to Evacuation Center, Barangay San Pedro Apartado, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 7000000,
+      "fiscalLabel": "FY 2022",
+      "statusLabel": "₱7.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8342422,
+      "lng": 120.5675091,
+      "barangay": "San Pedro Apartado",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building covered court barangay poblacion west alcala pangasinan 15842992 120 521126",
+      "sourceType": "GAA",
+      "code": "GAA 2026",
+      "name": "Construction of Multi-Purpose Building (Covered Court), Barangay Poblacion West, Alcala, Pangasinan (15.842992, 120. 521126)",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 7500000,
+      "fiscalLabel": "FY 2026",
+      "statusLabel": "₱7.50M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Poblacion West",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building covered court san juan elementary school school id 101704 barangay san juan alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2026",
+      "name": "Construction of Multi-Purpose Building (Covered Court), San Juan Elementary School (School ID: 101704), Barangay San Juan, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 7500000,
+      "fiscalLabel": "FY 2026",
+      "statusLabel": "₱7.50M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.842199549999998,
+      "lng": 120.5165377,
+      "barangay": "San Juan",
+      "matchPrecision": "Exact Landmark",
+      "matchedFacility": "San Juan Elementary School"
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building covered court san vicente elementary school school id 101707 barangay san vicente alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2026",
+      "name": "Construction of Multi-Purpose Building (Covered Court), San Vicente Elementary School (School ID: 101707), Barangay San Vicente, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 7500000,
+      "fiscalLabel": "FY 2026",
+      "statusLabel": "₱7.50M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.84417987142857,
+      "lng": 120.50915005714286,
+      "barangay": "San Vicente",
+      "matchPrecision": "Exact Landmark",
+      "matchedFacility": "San Vicente Elementary School"
+    },
+    {
+      "id": "gaa-18-001|construction of multipurpose building curareng alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2020",
+      "name": "Construction of Multi-Purpose Building, Curareng, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 5500000,
+      "fiscalLabel": "FY 2020",
+      "statusLabel": "₱5.50M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8561792,
+      "lng": 120.4834449,
+      "barangay": "Curareng",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of road alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2025",
+      "name": "Construction of Road, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 32000000,
+      "fiscalLabel": "FY 2025",
+      "statusLabel": "₱32.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Town-Wide / Unspecified",
+      "matchPrecision": "Municipal-Wide",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of road at brgy gualsic alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2025",
+      "name": "Construction of Road at Brgy. Gualsic, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 10000000,
+      "fiscalLabel": "FY 2025",
+      "statusLabel": "₱10.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8592212,
+      "lng": 120.499099,
+      "barangay": "Gualsic",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of road barangay atainan alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2025",
+      "name": "Construction of Road, Barangay Atainan, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 10000000,
+      "fiscalLabel": "FY 2025",
+      "statusLabel": "₱10.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.849767,
+      "lng": 120.4759121,
+      "barangay": "Atainan",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of road barangay laoac alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2022",
+      "name": "Construction of Road, Barangay Laoac, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 5000000,
+      "fiscalLabel": "FY 2022",
+      "statusLabel": "₱5.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8334807,
+      "lng": 120.5064611,
+      "barangay": "Laoac",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of road in barangays poblacion westsan juansan vicentelaoac alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2021",
+      "name": "Construction of Road in Barangays Poblacion West-San Juan-San Vicente-Laoac, Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 18000000,
+      "fiscalLabel": "FY 2021",
+      "statusLabel": "₱18.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Poblacion West",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of roads barangay canarvacanan alcala pangasinan sta 0000  sta 0990",
+      "sourceType": "GAA",
+      "code": "GAA 2026",
+      "name": "Construction of Roads, Barangay Canarvacanan, Alcala, Pangasinan Sta. 0+000 - Sta. 0+990",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 12155000,
+      "fiscalLabel": "FY 2026",
+      "statusLabel": "₱12.15M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8437299,
+      "lng": 120.5244978,
+      "barangay": "Canarvacanan",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of roads barangay caranglaan alcala pangasinan sta 0000  sta 0793",
+      "sourceType": "GAA",
+      "code": "GAA 2026",
+      "name": "Construction of Roads, Barangay Caranglaan, Alcala, Pangasinan  Sta. 0+000 - Sta. 0+793",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 9800000,
+      "fiscalLabel": "FY 2026",
+      "statusLabel": "₱9.80M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8423741,
+      "lng": 120.4766576,
+      "barangay": "Caranglaan",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of roads barangay curareng alcala pangasinan sta 0000  sta 0793",
+      "sourceType": "GAA",
+      "code": "GAA 2026",
+      "name": "Construction of Roads, Barangay Curareng, Alcala, Pangasinan  Sta. 0+000 - Sta. 0+793",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 9800000,
+      "fiscalLabel": "FY 2026",
+      "statusLabel": "₱9.80M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8561792,
+      "lng": 120.4834449,
+      "barangay": "Curareng",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|construction of roads barangay laoac alcala pangasinan sta 0000  sta 0793",
+      "sourceType": "GAA",
+      "code": "GAA 2026",
+      "name": "Construction of Roads, Barangay Laoac, Alcala, Pangasinan  Sta. 0+000 - Sta. 0+793",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 9800000,
+      "fiscalLabel": "FY 2026",
+      "statusLabel": "₱9.80M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8334807,
+      "lng": 120.5064611,
+      "barangay": "Laoac",
+      "matchPrecision": "Approximate Barangay Area",
+      "matchedFacility": null
+    },
+    {
+      "id": "gaa-18-001|rehabilitationimprovement of roads along alcala pangasinan",
+      "sourceType": "GAA",
+      "code": "GAA 2025",
+      "name": "Rehabilitation/Improvement of Roads along Alcala, Pangasinan",
+      "agency": "Department of Public Works and Highways (DPWH)",
+      "amountPhp": 20000000,
+      "fiscalLabel": "FY 2025",
+      "statusLabel": "₱20.00M Enacted",
+      "documentUrl": "https://budget.betteralcala.org/transparency",
+      "lat": 15.8467,
+      "lng": 120.5219,
+      "barangay": "Town-Wide / Unspecified",
+      "matchPrecision": "Municipal-Wide",
+      "matchedFacility": null
+    }
+  ]
+}
